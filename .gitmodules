@@ -1,0 +1,3 @@
+[submodule "fleetgner-web/lemonade-legends-site"]
+	path = fleetgner-web/lemonade-legends-site
+	url = https://github.com/ContextVM/lemonade-legends-site
